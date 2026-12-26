@@ -1,7 +1,6 @@
-
 /* CACAO RADIO — LA PÉPITE
-   SOURCE UNIQUE DES DIX ARTICLES.
-   Mise à jour : 28 novembre 2026.
+   SOURCE UNIQUE DES ONZE ARTICLES.
+   Mise à jour : 26 décembre 2026.
    Les nouveautés sont classées par date.
 */
 
@@ -13,7 +12,51 @@ const GITHUB = "https://raw.githubusercontent.com/cacaoradio/cacao-radio/main/";
 window.CACAO_PEPITES = [
 
 /* =====================================
-   1 - JUSTICE – FLOWER IN A HURRICANE
+   1 - DON TOLIVER – VOGUE
+===================================== */
+
+{
+id:"don-toliver-vogue",
+date:"2026-12-26",
+categorie:"Nouveauté musicale",
+titre:"Don Toliver – Vogue (feat. FKA twigs & Tame Impala)",
+resume:"Avec « Vogue », Don Toliver s'entoure de Tame Impala et de FKA twigs. Un titre dansant et hypnotique, porté par un clip exceptionnel, à découvrir sur Cacao Radio.",
+image:GITHUB+"la-pepite-don-toliver-vogue.png",
+youtube:"https://youtu.be/1QVc2oudTYU",
+contenu:[
+{
+titre:"",
+texte:"C'est la Pépite du jour sur Cacao Radio ! Avec « Vogue », Don Toliver réunit Tame Impala et surtout FKA twigs, artiste hors norme qui chante, danse et transforme chaque image en œuvre."
+},
+{
+titre:"Un clip à la réalisation exceptionnelle",
+texte:"Derrière la caméra, Jordan Hemingway signe un véritable film de mode. Dans un décor de fin du monde, entre murs qui s'effritent et camions militaires, la lumière et les silhouettes composent des tableaux saisissants. FKA twigs y déploie sa propre séquence de voguing et magnétise le regard."
+},
+{
+titre:"FKA twigs, la danse avant tout",
+texte:"De son vrai nom Tahliah Barnett, elle est née en 1988 à Cheltenham, en Angleterre. Partie à Londres à 17 ans, elle danse d'abord pour Kylie Minogue ou Ed Sheeran, et dans le clip « Price Tag » de Jessie J, avant de se lancer dans la musique."
+},
+{
+titre:"« Two Weeks », la révélation",
+texte:"En 2014, son premier album « LP1 » la propulse sur le devant de la scène et lui vaut une nomination au Mercury Prize. Son titre phare, « Two Weeks », impose sa voix aérienne et son univers, entre R&B, électro et art pop."
+},
+{
+titre:"De « Cellophane » au Grammy",
+texte:"En 2019, l'album « Magdalene » confirme son talent. La bouleversante ballade « Cellophane » voit son clip nommé aux Grammy Awards. Viennent ensuite « Caprisongs », avec notamment « Tears in the Club » aux côtés de The Weeknd, puis « Eusexua », sacré meilleur album dance/électronique aux Grammy Awards en 2026."
+},
+{
+titre:"Une nouvelle consécration avec « Vogue »",
+texte:"Le succès continue : ce titre lui offre sa toute première entrée au Billboard Hot 100, directement à la 15e place."
+},
+{
+titre:"La Pépite de Cacao Radio",
+texte:"« Vogue » est désormais diffusé en nouveauté sur Cacao Radio ! La mélodie de Don Toliver, la touche psychédélique de Tame Impala et la grâce de FKA twigs forment un trio irrésistible. Retrouvez-les sur CacaoRadio.com."
+}
+]
+},
+
+/* =====================================
+   2 - JUSTICE – FLOWER IN A HURRICANE
 ===================================== */
 
 {
@@ -69,7 +112,7 @@ texte:"« Flower in a Hurricane » est désormais diffusé en nouveauté sur Cac
 },
 
 /* =====================================
-   2 - NATALIE IMBRUGLIA – BEAUTIFUL LOVE
+   3 - NATALIE IMBRUGLIA – BEAUTIFUL LOVE
 ===================================== */
 
 {
@@ -125,7 +168,7 @@ texte:"Avec « Beautiful Love », Natalie Imbruglia nous rappelle qu'il est touj
 },
 
 /* =====================================
-   3 - IVANA JUNE – VERANO!
+   4 - IVANA JUNE – VERANO!
 ===================================== */
 
 {
@@ -161,7 +204,7 @@ texte:"Entre énergie pop et mélancolie des beaux jours, « Verano! » est une 
 },
 
 /* =====================================
-   4 - NIKO RUBIO
+   5 - NIKO RUBIO
 ===================================== */
 
 {
@@ -213,7 +256,7 @@ texte:"Avec « All I Want Is You », Niko Rubio nous offre une chanson sincère,
 },
 
 /* =====================================
-   5 - LEON BRIDGES
+   6 - LEON BRIDGES
 ===================================== */
 
 {
@@ -253,7 +296,7 @@ texte:"Avec « Watch You Dance », Leon Bridges signe un morceau généreux et l
 },
 
 /* =====================================
-   6 - NYADA
+   7 - NYADA
 ===================================== */
 
 {
@@ -293,7 +336,7 @@ texte:"Avec « Alive », NyaDa nous offre une invitation à la découverte, à l
 },
 
 /* =====================================
-   7 - DANIELLE PONDER
+   8 - DANIELLE PONDER
 ===================================== */
 
 {
@@ -329,7 +372,7 @@ texte:"Avec « Open Windows », Danielle Ponder rejoint les artistes que nous ai
 },
 
 /* =====================================
-   8 - CHARLOTTE CARDIN
+   9 - CHARLOTTE CARDIN
 ===================================== */
 
 {
@@ -362,7 +405,7 @@ texte:"Avec « Memories (Souvenirs) », Charlotte Cardin nous rappelle pourquoi 
 },
 
 /* =====================================
-   9 - OFÉ
+   10 - OFÉ
 ===================================== */
 
 {
@@ -395,7 +438,7 @@ texte:"Avec « Cœur », Ofé rejoint les découvertes musicales que nous avons 
 },
 
 /* =====================================
-   10 - GOTTS STREET PARK
+   11 - GOTTS STREET PARK
 ===================================== */
 
 {
